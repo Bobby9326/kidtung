@@ -1,0 +1,14 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  padding: 28px 0 72px;
+}
+
+@media (max-width: 600px) {
+  .app-main { padding: 18px 0 56px; }
+}
